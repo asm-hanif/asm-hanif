@@ -115,12 +115,7 @@ Learning AWS AI/ML
 </tr>
 
 <tr>
-<td valign="middle">
-
-01 · LANGUAGES
-<sub>the alphabet</sub>
-
-</td>
+<td valign="middle"><b>01 · LANGUAGES</b><br><sub>the alphabet</sub></td>
 <td>
 
 <img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=for-the-badge&logo=javascript&logoColor=C9A24B"/>
@@ -134,12 +129,7 @@ Learning AWS AI/ML
 </tr>
 
 <tr>
-<td valign="middle">
-
-02 · WEB & BACKEND
-<sub>the engine room</sub>
-
-</td>
+<td valign="middle"><b>02 · WEB &amp; BACKEND</b><br><sub>the engine room</sub></td>
 <td>
 
 <img src="https://img.shields.io/badge/Node.js-0A0A0A?style=for-the-badge&logo=nodedotjs&logoColor=C9A24B"/>
@@ -151,12 +141,7 @@ Learning AWS AI/ML
 </tr>
 
 <tr>
-<td valign="middle">
-
-03 · MOBILE & CLOUD
-<sub>in every pocket</sub>
-
-</td>
+<td valign="middle"><b>03 · MOBILE &amp; CLOUD</b><br><sub>in every pocket</sub></td>
 <td>
 
 <img src="https://img.shields.io/badge/Android%20Studio-0A0A0A?style=for-the-badge&logo=androidstudio&logoColor=C9A24B"/>
@@ -169,12 +154,7 @@ Learning AWS AI/ML
 </tr>
 
 <tr>
-<td valign="middle">
-
-04 · DATA
-<sub>the vault</sub>
-
-</td>
+<td valign="middle"><b>04 · DATA</b><br><sub>the vault</sub></td>
 <td>
 
 <img src="https://img.shields.io/badge/PostgreSQL-0A0A0A?style=for-the-badge&logo=postgresql&logoColor=C9A24B"/>
@@ -186,12 +166,7 @@ Learning AWS AI/ML
 </tr>
 
 <tr>
-<td valign="middle">
-
-05 · TOOLS
-<sub>the workshop</sub>
-
-</td>
+<td valign="middle"><b>05 · TOOLS</b><br><sub>the workshop</sub></td>
 <td>
 
 <img src="https://img.shields.io/badge/Git-0A0A0A?style=for-the-badge&logo=git&logoColor=C9A24B"/>
@@ -209,49 +184,22 @@ Learning AWS AI/ML
 
 <!-- ═════════════════════════ III · PROJECTS ═════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1a160d,100:000000&height=90&text=III%20%C2%B7%20THE%20COLLECTION&fontSize=26&fontColor=C9A24B&fontAlignY=42&desc=six%20works%20%C2%B7%20six%20problems%20solved&descSize=13&descColor=8A8372&descAlignY=72&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1a160d,100:000000&height=90&text=III%20%C2%B7%20THE%20COLLECTION&fontSize=26&fontColor=C9A24B&fontAlignY=42&desc=seven%20works%20%C2%B7%20seven%20problems%20solved&descSize=13&descColor=8A8372&descAlignY=72&animation=fadeIn" width="100%"/>
 </p>
 
 <table>
 <tr>
-<td align="center" width="33%">
-
-01 · FlatMate
-<sub>AI property marketplace</sub>
-
-</td>
-<td align="center" width="33%">
-
-02 · EasySheba
-<sub>healthcare platform</sub>
-
-</td>
-<td align="center" width="33%">
-
-03 · KajLagbe
-<sub>local service marketplace</sub>
-
-</td>
+<td align="center" width="33%"><b>01 · FlatMate</b><br><sub>AI property marketplace</sub></td>
+<td align="center" width="33%"><b>02 · EasySheba</b><br><sub>healthcare platform</sub></td>
+<td align="center" width="33%"><b>03 · KajLagbe</b><br><sub>local service marketplace</sub></td>
 </tr>
 <tr>
-<td align="center">
-
-04 · Campus Network
-<sub>university network simulation</sub>
-
-</td>
-<td align="center">
-
-05 · NagarFix
-<sub>smart city platform</sub>
-
-</td>
-<td align="center">
-
-06 · Smart Home
-<sub>ESP32 IoT automation</sub>
-
-</td>
+<td align="center"><b>04 · Campus Network</b><br><sub>university network simulation</sub></td>
+<td align="center"><b>05 · NagarFix</b><br><sub>smart city platform</sub></td>
+<td align="center"><b>06 · Smart Home</b><br><sub>ESP32 IoT automation</sub></td>
+</tr>
+<tr>
+<td align="center" colspan="3"><b>07 · BachelorBill</b><br><sub>mess &amp; bill manager</sub></td>
 </tr>
 </table>
 
@@ -259,7 +207,7 @@ Learning AWS AI/ML
 
 <!-- ───────────── 01 · FLATMATE ───────────── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=FLATMATE&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=AI-Powered%20Property%20Marketplace%20%26%20Rental%20Platform&descSize=17&descColor=C9A24B&descAlignY=68&animation=scaleIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=FLATMATE&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=AI-Powered%20Property%20Marketplace%20%26%20Rental%20Platform&descSize=17&descColor=C9A24B&descAlignY=68" width="100%" alt="FLATMATE"/>
 </p>
 
 <p align="center">
@@ -392,7 +340,7 @@ AI Property Recommendation
 
 <!-- ───────────── 02 · EASYSHEBA ───────────── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=EASYSHEBA&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=Healthcare%20Management%20%26%20Medical%20Service%20Platform&descSize=17&descColor=C9A24B&descAlignY=68&animation=scaleIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=EASYSHEBA&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=Healthcare%20Management%20%26%20Medical%20Service%20Platform&descSize=17&descColor=C9A24B&descAlignY=68" width="100%" alt="EASYSHEBA"/>
 </p>
 
 <p align="center">
@@ -458,7 +406,7 @@ ASP.NET Identity
 
 <!-- ───────────── 03 · KAJLAGBE ───────────── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=KAJLAGBE&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=Local%20Service%20Marketplace&descSize=17&descColor=C9A24B&descAlignY=68&animation=scaleIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=KAJLAGBE&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=Local%20Service%20Marketplace&descSize=17&descColor=C9A24B&descAlignY=68" width="100%" alt="KAJLAGBE"/>
 </p>
 
 <p align="center">
@@ -519,7 +467,7 @@ Firebase Storage
 
 <!-- ───────────── 04 · CAMPUS NETWORK ───────────── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=CAMPUS%20NETWORK&fontSize=50&fontColor=EDE6D6&fontAlignY=40&desc=University%20Network%20Simulation&descSize=17&descColor=C9A24B&descAlignY=68&animation=scaleIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=CAMPUS%20NETWORK&fontSize=50&fontColor=EDE6D6&fontAlignY=40&desc=University%20Network%20Simulation&descSize=17&descColor=C9A24B&descAlignY=68" width="100%" alt="CAMPUS NETWORK"/>
 </p>
 
 <p align="center">
@@ -580,7 +528,7 @@ Servers
 
 <!-- ───────────── 05 · NAGARFIX ───────────── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=NAGARFIX&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=Smart%20City%20Service%20Platform&descSize=17&descColor=C9A24B&descAlignY=68&animation=scaleIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=NAGARFIX&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=Smart%20City%20Service%20Platform&descSize=17&descColor=C9A24B&descAlignY=68" width="100%" alt="NAGARFIX"/>
 </p>
 
 <p align="center">
@@ -645,7 +593,7 @@ Technology: Kotlin • Firebase • Android
 
 <!-- ───────────── 06 · SMART HOME ───────────── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=SMART%20HOME&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=ESP32%20IoT%20Automation%20Project&descSize=17&descColor=C9A24B&descAlignY=68&animation=scaleIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=SMART%20HOME&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=ESP32%20IoT%20Automation%20Project&descSize=17&descColor=C9A24B&descAlignY=68" width="100%" alt="SMART HOME"/>
 </p>
 
 <p align="center">
@@ -689,6 +637,172 @@ Technology: Kotlin • Firebase • Android
 <tr>
 <td width="60%" align="center"><img src="media/mm.jpeg" width="100%" /><br><sub>◆ PROTOTYPE 01</sub></td>
 <td width="40%" align="center"><img src="media/mm2.jpeg" width="100%" /><br><sub>◆ PROTOTYPE 02</sub></td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:6b5a2e,100:0A0A0A&height=1" width="50%"/>
+</p>
+
+<!-- ───────────── 07 · BACHELORBILL ───────────── -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=BACHELORBILL&fontSize=50&fontColor=EDE6D6&fontAlignY=40&desc=Mess%20Manager%20%26%20Shared%20Expense%20Splitting%20App&descSize=17&descColor=C9A24B&descAlignY=68" width="100%" alt="BACHELORBILL"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-0A0A0A?style=flat-square&logo=kotlin&logoColor=C9A24B"/>
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-0A0A0A?style=flat-square&logo=jetpackcompose&logoColor=C9A24B"/>
+  <img src="https://img.shields.io/badge/Firebase-0A0A0A?style=flat-square&logo=firebase&logoColor=C9A24B"/>
+  <img src="https://img.shields.io/badge/Android-0A0A0A?style=flat-square&logo=android&logoColor=C9A24B"/>
+  <img src="https://img.shields.io/badge/Offline--First-C9A24B?style=flat-square&labelColor=0A0A0A"/>
+  <img src="https://img.shields.io/badge/Real--time%20Sync-C9A24B?style=flat-square&labelColor=0A0A0A"/>
+  <img src="https://img.shields.io/badge/AES--256%20Encrypted-C9A24B?style=flat-square&labelColor=0A0A0A"/>
+</p>
+
+> An Android app that takes the headache out of running a shared bachelor mess. Roommates track daily meals, market spending, deposits and fixed bills in one place, and BachelorBill calculates everyone's exact monthly bill automatically. Every phone works offline and syncs in real time, and all group data is end-to-end encrypted with a secret join code.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+◆ Key Features
+
+ 👥 Create a mess group & invite roommates via join code / QR
+ ✅ Admin approval for every join request
+ 🛡️ Primary Admin, Co-Admin & Member roles
+ 🍽️ Daily meal tracking — breakfast, lunch & dinner
+ 📌 Minimum-meal rules (group default + per-member override)
+ 🛒 Market expenses — paid from pocket or common fund
+ 💳 Member deposits with running totals
+ 🏠 Fixed costs — rent, electricity, gas, water, Wi-Fi, cook fee
+ 🧮 Automatic monthly bill with exact per-meal rate
+ 📢 Notice board with push notifications
+ 📴 Offline-first with real-time cloud sync
+ 🔒 Group data sealed with AES-256-GCM
+
+</td>
+
+<td width="50%" valign="top">
+
+◆ Smart Billing Engine
+
+The core of BachelorBill is a precise, fair billing calculator.
+
+Money Logic
+
+ 💵 All amounts in integer paisa — zero floating-point errors
+ 🍽️ Per-meal rate = market cost ÷ billed meals
+ 📌 Billed meals = max(meals eaten, minimum)
+ 🧾 Largest-remainder split — shares add up to the exact total
+ ⚖️ Balance = deposits + own-pocket spending − bill
+
+Admin Controls
+
+ ⚙️ Toggle breakfast as a meal
+ 🎚️ Choose how the per-meal rate is calculated
+ 🔧 Promote co-admins, set minimums, manage members
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+◆ How Sync Works
+
+```text
+   📱 Member's Phone                ☁️ Cloud
+ ┌──────────────────┐         ┌──────────────────┐
+ │  Meal / Expense  │         │  Cloud Firestore │
+ │  Deposit / Notice│         │  (create-only    │
+ └────────┬─────────┘         │   encrypted ops) │
+          │                   └────────┬─────────┘
+          ▼                            ▲
+   Immutable Operation                 │
+          │                            │
+          ▼                            │
+   Seal with AES-256-GCM ──────────────┘
+          │
+          ▼
+   Local Op Log (offline)  ◀── real-time listeners
+          │
+          ▼
+   Fold by Hybrid Logical Clock
+          │
+          ▼
+   ✅ Identical state on every phone
+```
+
+</td>
+<td width="50%" valign="top">
+
+◆ Technology
+
+```text
+Kotlin
+Jetpack Compose
+Material Design 3
+Kotlin Coroutines
+Kotlinx Serialization
+Firebase Authentication
+Cloud Firestore
+Firestore Security Rules
+AES-256-GCM Encryption
+ML Kit Code Scanner
+ZXing QR Generation
+Foreground Sync Service
+Notification Channels
+JUnit Unit Tests
+```
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+◆ Security Model
+
+ 🔑 Join code is the group secret (80-bit, QR-encoded)
+ 🔐 Data is sealed before it ever reaches the cloud
+ 🪪 Every member is bound to their Firebase account
+ 🚫 Nobody can approve themselves or act as another member
+ 👑 The creator can never lose admin rights
+ ✍️ Server rules make every change create-only
+
+</td>
+<td width="50%" valign="top">
+
+◆ Engineering Highlights
+
+ 🧩 Event-sourced operation log, rebuilt deterministically
+ 🔄 Conflict-free merging in any arrival order
+ 📴 Full offline support with automatic re-upload
+ 🔔 Background sync for join requests & notices
+ 🧪 Unit tests for billing, permissions, convergence & crypto
+ 📱 Android 8.0+ (API 26)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td colspan="2" align="center"><img src="media/bachelorbill1.png" width="100%" /><br><sub>◆ BILL</sub></td>
+<td colspan="2" align="center"><img src="media/bachelorbill2.png" width="100%" /><br><sub>◆ MEALS</sub></td>
+<td colspan="2" align="center"><img src="media/bachelorbill3.png" width="100%" /><br><sub>◆ MARKET</sub></td>
+<td colspan="2" align="center"><img src="media/bachelorbill4.png" width="100%" /><br><sub>◆ DEPOSITS</sub></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2" align="center"><img src="media/bachelorbill5.png" width="100%" /><br><sub>◆ FIXED COSTS</sub></td>
+<td colspan="2" align="center"><img src="media/bachelorbill6.png" width="100%" /><br><sub>◆ NOTICES</sub></td>
+<td colspan="2" align="center"><img src="media/bachelorbill7.png" width="100%" /><br><sub>◆ GROUP</sub></td>
+<td></td>
 </tr>
 </table>
 
