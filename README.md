@@ -792,7 +792,7 @@ JUnit Unit Tests
 
 <table>
 <tr>
-<td colspan="2" align="center"><img src="media/bachelorbill1.png" width="100%" /><br><sub>◆ BILL</sub></td>
+<td colspan="2" align="center"><img src="media/bachelorbill1.jpeg" width="100%" /><br><sub>◆ BILL</sub></td>
 <td colspan="2" align="center"><img src="media/bachelorbill2.png" width="100%" /><br><sub>◆ MEALS</sub></td>
 <td colspan="2" align="center"><img src="media/bachelorbill3.png" width="100%" /><br><sub>◆ MARKET</sub></td>
 <td colspan="2" align="center"><img src="media/bachelorbill4.png" width="100%" /><br><sub>◆ DEPOSITS</sub></td>
