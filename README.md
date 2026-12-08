@@ -340,7 +340,7 @@ AI Property Recommendation
 
 <!-- ───────────── 02 · EASYSHEBA ───────────── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=EASYSHEBA&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=Healthcare%20Management%20%26%20Medical%20Service%20Platform&descSize=17&descColor=C9A24B&descAlignY=68" width="100%" alt="EASYSHEBA"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=EASYSHEBA&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=Healthcare%20Management%20Medical%20Service&descSize=17&descColor=C9A24B&descAlignY=68" width="100%" alt="KAJLAGBE"/>
 </p>
 
 <p align="center">
