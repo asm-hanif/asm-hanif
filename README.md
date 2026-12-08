@@ -207,7 +207,7 @@ Learning AWS AI/ML
 
 <!-- ───────────── 01 · FLATMATE ───────────── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=FLATMATE&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=AI-Powered%20Property%20Marketplace%20%26%20Rental%20Platform&descSize=17&descColor=C9A24B&descAlignY=68" width="100%" alt="FLATMATE"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=FLATMATE&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=AI-Powered%20Property%20Marketplace&descSize=17&descColor=C9A24B&descAlignY=68" width="100%" alt="KAJLAGBE"/>
 </p>
 
 <p align="center">
