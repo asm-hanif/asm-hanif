@@ -793,15 +793,15 @@ JUnit Unit Tests
 <table>
 <tr>
 <td colspan="2" align="center"><img src="media/bachelorbill1.jpeg" width="100%" /><br><sub>◆ BILL</sub></td>
-<td colspan="2" align="center"><img src="media/bachelorbill2.png" width="100%" /><br><sub>◆ MEALS</sub></td>
-<td colspan="2" align="center"><img src="media/bachelorbill3.png" width="100%" /><br><sub>◆ MARKET</sub></td>
-<td colspan="2" align="center"><img src="media/bachelorbill4.png" width="100%" /><br><sub>◆ DEPOSITS</sub></td>
+<td colspan="2" align="center"><img src="media/bachelorbill2.jpeg" width="100%" /><br><sub>◆ MEALS</sub></td>
+<td colspan="2" align="center"><img src="media/bachelorbill3.jpeg" width="100%" /><br><sub>◆ MARKET</sub></td>
+<td colspan="2" align="center"><img src="media/bachelorbill4.jpeg" width="100%" /><br><sub>◆ DEPOSITS</sub></td>
 </tr>
 <tr>
 <td></td>
-<td colspan="2" align="center"><img src="media/bachelorbill5.png" width="100%" /><br><sub>◆ FIXED COSTS</sub></td>
-<td colspan="2" align="center"><img src="media/bachelorbill6.png" width="100%" /><br><sub>◆ NOTICES</sub></td>
-<td colspan="2" align="center"><img src="media/bachelorbill7.png" width="100%" /><br><sub>◆ GROUP</sub></td>
+<td colspan="2" align="center"><img src="media/bachelorbill5.jpeg" width="100%" /><br><sub>◆ FIXED COSTS</sub></td>
+<td colspan="2" align="center"><img src="media/bachelorbill6.jpeg" width="100%" /><br><sub>◆ NOTICES</sub></td>
+<td colspan="2" align="center"><img src="media/bachelorbill7.jpeg" width="100%" /><br><sub>◆ GROUP</sub></td>
 <td></td>
 </tr>
 </table>
