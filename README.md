@@ -646,7 +646,7 @@ Technology: Kotlin • Firebase • Android
 
 <!-- ───────────── 07 · BACHELORBILL ───────────── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=BACHELORBILL&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=Mess%20Manager%20%26%20Shared%20Expense%20Splitting%20App&descSize=17&descColor=C9A24B&descAlignY=68" width="100%" alt="KAJLAGBE"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1a160d,100:C9A24B&height=170&text=BACHElORBILL&fontSize=54&fontColor=EDE6D6&fontAlignY=40&desc=Mess%20Manager%20%26%20Shared%20Expense%20Splitting%20App&descSize=17&descColor=C9A24B&descAlignY=68" width="100%" alt="KAJLAGBE"/>
 </p>
 
 <p align="center">
